@@ -7,11 +7,11 @@
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+title                    : Kashifah Afroz
+name                     : Kashifah Afroz
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+description              : "Mechanical engineering student at Cornell. I enjoy working with biomechanics and fluid dynamics on my project team SensTech. I also have been learning how to design original parts using additive and subtractive manufacturing."
 
 # Theme and Style
 theme: jekyll-theme-minimal
