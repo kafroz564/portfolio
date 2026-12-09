@@ -12,4 +12,4 @@ imagealt: First page of calculations for design process
 
 MAE 2020 portfolio project: I designed a planar, pin-jointed steel Pratt truss for a 12 m pedestrian bridge that carries a 30 kN uniformly distributed load. The final design is 3 m tall with six 2 m panels and uses A36 steel members with an area of 65 mm². Each truss weighs 283.2 N, the minimum factor of safety is [], and the midspan deflection is [] mm, below the 25 mm limit.
 
-![Page 1]({{ '/assets/images/MAE2210-20project-20page-201.jpeg' | relative_url }})
+![Page 1]({{ '/assets/images/MAE2020-Portfolio-Design-Page-1.jpeg' | relative_url }})
