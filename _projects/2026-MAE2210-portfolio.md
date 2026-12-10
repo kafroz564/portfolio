@@ -4,7 +4,7 @@ title: Automotive A/C Refrigerant Conversion (R-134a to R-1234yf)
 description: Thermodynamic redesign of a 6.5 kW car A/C cycle for R-1234yf
 technologies:
   - Thermodynamics
-featured: true   # change to true to always show this project on your home page
+featured: false   # change to true to always show this project on your home page
 image: /assets/images/MAE2210 project page 1.jpeg
 imagealt: First page of calculations for conversion to R-1234yf
 ---
